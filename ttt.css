@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: peachpuff; /* Peach background 🍑 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.game-container {
+  text-align: center;
+  background: #fff3e0;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #d35400;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 5px;
+  margin: 20px auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #ffe0b2;
+  border: 2px solid #d35400;
+  font-size: 2em;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.cell.taken {
+  cursor: not-allowed;
+  color: #333;
+}
+
+.menu {
+  margin: 10px 0;
+}
+
+#status {
+  font-size: 18px;
+  margin: 15px 0;
+  font-weight: bold;
+  color: #6d4c41;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #d35400;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e67e22;
+}
